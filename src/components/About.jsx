@@ -52,14 +52,23 @@ export default function About() {
 
             <p className="break-words text-left text-sm leading-7 text-gray-400 sm:text-base sm:leading-7">
               I'm <span className="font-semibold text-white">Umesh Kumar</span>,
-              a Computer Science Engineering graduate from AKTU passionate about
-              technology, problem-solving, and creating meaningful digital
+              a Computer Science Engineering graduate from AKTU, passionate
+              about technology, problem-solving, and building meaningful digital
               experiences.
-              <br />I enjoy exploring new technologies and transforming ideas
-              into modern, responsive, and user-friendly web applications. With
-              skills in React.js, JavaScript, Node.js, Express.js, and MongoDB,
-              I'm continuously learning, refining my abilities, and working
-              toward becoming a well-rounded full-stack developer.
+              <br />
+              I enjoy exploring new technologies and transforming ideas into
+              modern, responsive, and user-friendly web applications. With
+              hands-on experience in React.js, JavaScript, Node.js, Express.js,
+              and MongoDB, I'm continuously improving my technical skills and
+              building practical solutions.
+              <br />
+              I'm currently{" "}
+              <span className="font-semibold text-white">
+                seeking paid internship opportunities and full-time roles
+              </span>
+              , where I can contribute my skills, gain industry experience,
+              collaborate with talented teams, and grow as a Full-Stack
+              Developer.
             </p>
           </div>
 

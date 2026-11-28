@@ -3,31 +3,61 @@ import { FaGithub } from "react-icons/fa";
 
 const projects = [
   {
-    title: "ShopNest — E-commerce Website",
+    title: "ResumeIQ",
+    description:
+      "An AI-powered resume analyzer that evaluates resumes against job descriptions, identifies skill gaps, and provides actionable feedback to help candidates improve their job applications.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "Google Gemini AI", "JWT"],
+    github:
+      "https://github.com/Umesh590/ResumeIQ-AI-Powered-Resume-Analyzer.git",
+    live: "https://interviewai-frontend-sd63.onrender.com",
+    number: "01",
+  },
+  {
+    title: "ShopNest",
     description:
       "A full-stack shopping application with product listings, category filtering, user authentication, and admin product management.",
-    tech: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB"],
+    tech: [
+      "React",
+      "Redux Toolkit",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Tailwind CSS",
+      "Razorpay",
+      "JWT",
+      "Nodemailer",
+      "Cloudinary",
+    ],
     github: "https://github.com/Umesh590/ShopNest-Ecom-MERN_Project.git",
-    live: "",
-    number: "01",
+    live: "https://shopnest-ecom-2ubp.onrender.com",
+    number: "02",
   },
   {
     title: "Real-Time Chat Application",
     description:
       "A messaging application featuring real-time communication, user authentication, conversation history, and image sharing.",
-    tech: ["React", "Socket.IO", "Node.js", "Express", "MongoDB"],
+    tech: [
+      "React",
+      "Socket.IO",
+      "Node.js",
+      "Express",
+      "MongoDB ",
+      "Tailwind CSS",
+      "JWT",
+      "Cloudinary",
+    ],
     github: "https://github.com/Umesh590/realtimeChatApp.git",
-    live: "",
-    number: "02",
+    live: "https://chatapp-ope2.onrender.com",
+    number: "03",
   },
   {
     title: "Finance Management App",
     description:
       "A personal finance dashboard for tracking expenses, viewing charts, and managing transactions with a responsive interface.",
-    tech: ["React", "Context API", "Tailwind CSS", "Recharts"],
+    tech: ["React", "Context API", "Tailwind CSS", "charts"],
     github: "https://github.com/Umesh590/Finance-Management-App.git",
-    live: "",
-    number: "03",
+    live: "https://finance-management-app-two.vercel.app",
+    number: "04",
   },
 ];
 
@@ -105,14 +135,27 @@ export default function Projects() {
                 ))}
               </div>
 
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-blue-400"
-              >
-                View Source Code <ExternalLink size={16} />
-              </a>
+              <div className="mt-7 flex flex-wrap items-center gap-5">
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-blue-400"
+                >
+                  View Source Code <ExternalLink size={16} />
+                </a>
+
+                {project.live && (
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 transition hover:text-blue-300"
+                  >
+                    Live Demo <ExternalLink size={16} />
+                  </a>
+                )}
+              </div>
             </article>
           ))}
         </div>

@@ -60,8 +60,8 @@ export default function Hero() {
           {/* Action buttons */}
           <div className="mt-9 flex flex-wrap gap-3">
             <a
-              href="/UmeshKumar_MERN_Resume.pdf"
-              download="UmeshKumar_MERN_Resume.pdf"
+              href="/Umesh Kumar MERN Stack Developer.pdf"
+              download="Umesh Kumar MERN Stack Developer"
               className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-500 px-5 py-3.5 font-semibold text-white shadow-lg shadow-blue-500/20 transition duration-300 hover:-translate-y-1 hover:shadow-cyan-500/20"
             >
               <Download size={18} />
@@ -82,7 +82,7 @@ export default function Hero() {
             <span className="mr-2 text-sm text-gray-500">Let's connect</span>
 
             <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=umeshjha7890%40gmail.com"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=umeshkumar20271%40gmail.com"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Email Umesh"
@@ -90,7 +90,7 @@ export default function Hero() {
               onClick={(e) => {
                 if (/Android/i.test(navigator.userAgent)) {
                   e.preventDefault();
-                  window.location.href = "mailto:umeshjha7890@gmail.com";
+                  window.location.href = "mailto:umeshkumar20271@gmail.com";
                 }
               }}
               className="rounded-xl border border-white/10 bg-white/[0.03] p-3 text-gray-400 transition hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-300"

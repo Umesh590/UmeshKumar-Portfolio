@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Mail, MapPin, Phone, Send, ArrowUpRight } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
-const EMAIL = "umeshjha7890@gmail.com";
+const EMAIL = "umeshkumar20271@gmail.com";
 
 const openEmail = (subject = "", body = "") => {
   const isAndroid = /Android/i.test(navigator.userAgent);
